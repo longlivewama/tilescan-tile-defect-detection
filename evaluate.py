@@ -1,6 +1,6 @@
 """Measure best.pt on the test split, defect by defect.
 
-    python evaluate.py --data /content/Tile-defect-detection-3
+    python evaluate.py --data dataset
 
 Writes test_metrics.json next to this file; TileScan then shows the table in its sidebar.
 """

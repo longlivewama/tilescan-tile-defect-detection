@@ -1,6 +1,6 @@
 """Add your own photos (my_photos) to the dataset and fine-tune from best.pt.
 
-    python retrain.py --data /content/Tile-defect-detection-3
+    python retrain.py --data dataset
 
 First correct the boxes in my_photos/labels (for example by uploading the photos and labels to
 Roboflow). Training on uncorrected boxes only teaches the model its own mistakes.
