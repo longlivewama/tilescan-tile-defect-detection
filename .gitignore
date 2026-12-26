@@ -1,0 +1,10 @@
+# model weights: download from Google Drive (see README)
+*.pt
+
+.venv/
+__pycache__/
+my_photos/
+runs/
+.agents/
+.claude/
+.DS_Store
