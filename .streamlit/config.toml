@@ -1,0 +1,19 @@
+[server]
+address = "localhost"
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#D6D3CD"
+backgroundColor = "#000000"
+secondaryBackgroundColor = "#0F0F0F"
+textColor = "#F5F5F4"
+borderColor = "#3A3835"
+baseRadius = "6px"
+font = "'Fira Sans':https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap"
