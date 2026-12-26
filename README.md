@@ -32,15 +32,17 @@ These notes are general guidance, not a quality standard.
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A["Tile photo"] --> B["Rotate using the photo's EXIF data"]
-    B --> C["Split into 3 x 3 sections"]
-    C --> D["YOLO11s on each section at 640 px"]
-    D --> E["Confidence filter for each defect type"]
-    E --> F["Remove duplicate boxes"]
-    F --> G["Accept or Reject"]
-    G --> H["Marked photo, risk notes, reports"]
+```text
+Tile photo
+    |  rotate using the photo's EXIF data
+    v
+9 sections (3 x 3)
+    |  YOLO11s on each section at 640 px
+    v
+Defect boxes
+    |  confidence filter for each type, then remove duplicates
+    v
+Accept or Reject  -->  marked photo, risk notes, reports
 ```
 
 1. **Sections, not the whole photo.** Defects are small compared with a tile. The photo is cut into 9 sections, which is also how the training images were prepared, so each defect reaches the model at a larger size.
